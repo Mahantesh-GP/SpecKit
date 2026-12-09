@@ -1,11 +1,17 @@
-This week, I completed the initial research and defined the execution approach and success measures for both initiatives. I have identified potential techniques for improving unit test effectiveness and optimizing regression execution. My next focus will be evaluating existing tools and establishing benchmarks for practical validation. I will also update the weekly progress in the ownership tracker today
-
-Unit Test Effectiveness and Early Defect Detection
+2027 EA Focus — From AI Adoption to Measurable Engineering Impact
 
 
+I was thinking that one of our key focus areas for 2027 could be maximizing the value of AI adoption across Technology Services.
+
+Application teams are already using GitHub Copilot and establishing their own engineering practices. Instead of introducing additional tools or processes, we could focus on understanding where teams are still facing challenges despite AI adoption and how EA can help address those challenges.
+
+Our focus should be on delivering measurable improvements in engineering productivity, software quality and overall delivery effectiveness, without introducing unnecessary overhead for application teams.
 
 
-Initial research on test impact analysis and regression optimization completed. Identified potential approaches and quality safeguards. Next step is to evaluate existing tools and establish a regression execution benchmark.
+outcomes:
 
-
-Regression Testing Optimization
+Reduced development effort and rework.
+Faster feature delivery.
+Improved software quality and release confidence.
+Better returns on existing AI investments.
+Reduced engineering overhead for application teams.
